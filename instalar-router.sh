@@ -3,6 +3,10 @@
 #
 #   wget -qO- https://raw.githubusercontent.com/1985a/zebes-flujos/main/instalar-router.sh | sh
 #
+# Una versión concreta:  ... | ZF_VERSION=v0.4.0 sh
+# Sin internet en el router: descarga el paquete de la página de releases en tu PC, cópialo al
+# router (scp -O), descomprímelo (tar -xzf) y ejecuta  sh instalar-router.sh  dentro de la carpeta.
+#
 # Si se ejecuta desde una copia del repositorio (con la carpeta root/ al lado) usa esa copia;
 # si no, descarga la última versión de GitHub en /tmp (RAM).
 # Escribe en la flash solo los archivos del programa (~1,3 MB), una vez. Después, solo cuando
@@ -11,6 +15,8 @@ set -e
 
 REPO="${ZF_REPO:-1985a/zebes-flujos}"
 RAMA="${ZF_RAMA:-main}"
+# ZF_VERSION=v0.4.0 instala esa versión publicada (release) en lugar de la rama main
+VERSION_ZF="${ZF_VERSION:-}"
 
 msg() { printf '\033[1m%s\033[0m\n' "$*"; }
 error() { printf 'Error: %s\n' "$*" >&2; exit 1; }
@@ -25,8 +31,13 @@ if [ ! -d "$ORIGEN/root/usr/share/flujos" ]; then
 	TMP=/tmp/zebes-flujos.$$
 	mkdir -p "$TMP"
 	trap 'rm -rf "$TMP"' EXIT
-	msg "Descargando $REPO ($RAMA)…"
-	URL="https://codeload.github.com/$REPO/tar.gz/refs/heads/$RAMA"
+	if [ -n "$VERSION_ZF" ]; then
+		msg "Descargando $REPO $VERSION_ZF…"
+		URL="https://codeload.github.com/$REPO/tar.gz/refs/tags/$VERSION_ZF"
+	else
+		msg "Descargando $REPO ($RAMA)…"
+		URL="https://codeload.github.com/$REPO/tar.gz/refs/heads/$RAMA"
+	fi
 	if command -v uclient-fetch >/dev/null; then uclient-fetch -q -O "$TMP/zf.tgz" "$URL"
 	elif command -v wget >/dev/null; then wget -q -O "$TMP/zf.tgz" "$URL"
 	elif command -v curl >/dev/null; then curl -fsSL -o "$TMP/zf.tgz" "$URL"

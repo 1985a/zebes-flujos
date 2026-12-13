@@ -69,6 +69,16 @@ El instalador detecta las redes LAN del router (VLAN incluidas) y las pone en `/
 Si actualizas (vuelves a ejecutarlo), **no toca tu configuración** ni tus firmas propias, y añade
 el programa a `/etc/sysupgrade.conf` para que sobreviva a una actualización del firmware.
 
+**Opción 3: desde una versión publicada** ([Releases](https://github.com/1985a/zebes-flujos/releases)).
+Descarga `zebes-flujos-<versión>.tar.gz`, cópialo al router y ejecuta el instalador que trae dentro:
+
+```sh
+scp -O zebes-flujos-0.4.0.tar.gz root@192.168.1.1:/tmp/
+ssh root@192.168.1.1 'cd /tmp && tar -xzf zebes-flujos-0.4.0.tar.gz && sh zebes-flujos-0.4.0/instalar-router.sh'
+```
+
+O directamente en el router, con internet: `wget -qO- https://raw.githubusercontent.com/1985a/zebes-flujos/main/instalar-router.sh | ZF_VERSION=v0.4.0 sh`
+
 **Desinstalar**: `sh desinstalar.sh` en el router, o `./desinstalar.sh root@192.168.1.1` desde el PC.
 
 ## Configuración
