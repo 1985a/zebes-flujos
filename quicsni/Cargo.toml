@@ -1,0 +1,18 @@
+[package]
+name = "quicsni"
+version = "0.1.0"
+edition = "2021"
+description = "Lee el nombre del sitio (SNI) del primer paquete de cada conexión QUIC"
+
+[dependencies]
+libc = "0.2"
+aes = "0.8"
+sha2 = "0.10"
+hkdf = "0.12"
+
+[profile.release]
+opt-level = "s"
+lto = true
+panic = "abort"
+strip = true
+codegen-units = 1

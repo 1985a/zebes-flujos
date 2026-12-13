@@ -1,0 +1,26 @@
+{
+	"luci-app-flujos": {
+		"description": "Flujos de red: qué aplicación usa cada cliente",
+		"read": {
+			"ubus": {
+				"flujos": [ "resumen", "apps", "clientes", "cliente", "activos", "linea", "sinclasificar", "eventos", "probar_nombre",
+					"historial", "avisos", "ajustes", "exportar" ]
+			}
+		},
+		"write": {
+			"ubus": {
+				"flujos": [ "reiniciar", "recargar_firmas", "memoria", "alias", "vigilar", "guardar_avisos", "probar_aviso",
+					"regla_guardar", "regla_borrar", "asignar", "desasignar", "borrar_avisos" ]
+			},
+			"uci": [ "flujos" ]
+		}
+	},
+	"flujos-archivo": {
+		"description": "Solo lectura del historial por hora, para archivarlo en un PC",
+		"read": {
+			"ubus": {
+				"flujos": [ "exportar", "resumen" ]
+			}
+		}
+	}
+}

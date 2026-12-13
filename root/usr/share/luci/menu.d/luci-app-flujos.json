@@ -1,0 +1,13 @@
+{
+	"admin/status/flujos": {
+		"title": "Flujos de red",
+		"order": 15,
+		"action": {
+			"type": "view",
+			"path": "flujos/vista"
+		},
+		"depends": {
+			"acl": [ "luci-app-flujos" ]
+		}
+	}
+}

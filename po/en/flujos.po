@@ -1,0 +1,1029 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+#: vista.js
+msgid "Dom"
+msgstr "Sun"
+
+#: vista.js
+msgid "Lun"
+msgstr "Mon"
+
+#: vista.js
+msgid "Mar"
+msgstr "Tue"
+
+#: vista.js
+msgid "Mié"
+msgstr "Wed"
+
+#: vista.js
+msgid "Jue"
+msgstr "Thu"
+
+#: vista.js
+msgid "Vie"
+msgstr "Fri"
+
+#: vista.js
+msgid "Sáb"
+msgstr "Sat"
+
+#: vista.js
+msgid "Equipo nuevo"
+msgstr "New device"
+
+#: vista.js
+msgid "DNS propio"
+msgstr "Own DNS"
+
+#: vista.js
+msgid "Vigilado"
+msgstr "Watched"
+
+#: vista.js
+msgid "Consumo"
+msgstr "Usage"
+
+#: vista.js
+msgid "App nueva"
+msgstr "New app"
+
+#: vista.js
+msgid "ahora"
+msgstr "now"
+
+#: vista.js
+msgid "hace %d min"
+msgstr "%d min ago"
+
+#: vista.js
+msgid "hace %d h"
+msgstr "%d h ago"
+
+#: vista.js
+msgid "hace %d d"
+msgstr "%d d ago"
+
+#: vista.js
+msgid "Otros"
+msgstr "Other"
+
+#: vista.js
+msgid "Ordenar por %s"
+msgstr "Sort by %s"
+
+#: vista.js
+msgid "Sin datos todavía"
+msgstr "No data yet"
+
+#: vista.js
+msgid "Modo ahorro de memoria: capturas en pausa"
+msgstr "Memory saving mode: capture paused"
+
+#: vista.js
+msgid "Memoria baja: el servicio se ha recortado"
+msgstr "Low memory: the service has scaled down"
+
+#: vista.js
+msgid "La RAM libre del router (%.1f %%) bajó del mínimo configurado (%d %%). Se pausó la captura de nombres y se vaciaron las tablas; la cuenta de tráfico por cliente sigue funcionando. Se reanuda sola al recuperarse."
+msgstr "The router's free RAM (%.1f %%) dropped below the configured minimum (%d %%). Name capture was paused and the tables were emptied; per-client traffic accounting keeps working. It resumes by itself once memory recovers."
+
+#: vista.js
+msgid "RAM libre del router: %.1f %% (mínimo %d %%). Se redujeron las tablas de nombres y se pausó el DNS inverso; todo lo demás sigue igual."
+msgstr "Router free RAM: %.1f %% (minimum %d %%). Name tables were reduced and reverse DNS was paused; everything else works as usual."
+
+#: vista.js
+msgid "Velocidad total de la red en los últimos %d s"
+msgstr "Total network speed over the last %d s"
+
+#: vista.js
+msgid "ahora · ↑ %s"
+msgstr "now · ↑ %s"
+
+#: vista.js
+msgid "clientes vistos"
+msgstr "clients seen"
+
+#: vista.js
+msgid "aplicaciones"
+msgstr "applications"
+
+#: vista.js
+msgid "conexiones activas"
+msgstr "active connections"
+
+#: vista.js
+msgid "descargado"
+msgstr "downloaded"
+
+#: vista.js
+msgid "subido"
+msgstr "uploaded"
+
+#: vista.js
+msgid "Mínimo libre garantizado: %d %% · tope del servicio: %d MB"
+msgstr "Guaranteed free minimum: %d %% · service limit: %d MB"
+
+#: vista.js
+msgid "RAM libre del router · servicio %s"
+msgstr "router free RAM · service %s"
+
+#: vista.js
+msgid "midiendo (copia diaria en flash)"
+msgstr "measuring (daily copy to flash)"
+
+#: vista.js
+msgid "midiendo (solo en RAM)"
+msgstr "measuring (RAM only)"
+
+#: vista.js
+msgid "Aplicaciones"
+msgstr "Applications"
+
+#: vista.js
+msgid "Clientes"
+msgstr "Clients"
+
+#: vista.js
+msgid "En vivo"
+msgstr "Live"
+
+#: vista.js
+msgid "Historial"
+msgstr "History"
+
+#: vista.js
+msgid "Actividad"
+msgstr "Activity"
+
+#: vista.js
+msgid "Avisos (%d)"
+msgstr "Alerts (%d)"
+
+#: vista.js
+msgid "Avisos"
+msgstr "Alerts"
+
+#: vista.js
+msgid "Sin clasificar"
+msgstr "Unclassified"
+
+#: vista.js
+msgid "Control"
+msgstr "Control"
+
+#: vista.js
+msgid "Filtrar…"
+msgstr "Filter…"
+
+#: vista.js
+msgid "¿Borrar todas las estadísticas acumuladas?"
+msgstr "Delete all accumulated statistics?"
+
+#: vista.js
+msgid "Reiniciar estadísticas"
+msgstr "Reset statistics"
+
+#: vista.js
+msgid "Aplicación"
+msgstr "Application"
+
+#: vista.js
+msgid "Total"
+msgstr "Total"
+
+#: vista.js
+msgid "Bajada / subida"
+msgstr "Down / up"
+
+#: vista.js
+msgid "Bajada"
+msgstr "Down"
+
+#: vista.js
+msgid "Subida"
+msgstr "Up"
+
+#: vista.js
+msgid "Quién"
+msgstr "Who"
+
+#: vista.js
+msgid "Conexiones"
+msgstr "Connections"
+
+#: vista.js
+msgid "Última vez"
+msgstr "Last seen"
+
+#: vista.js
+msgid "Cliente"
+msgstr "Client"
+
+#: vista.js
+msgid "Tráfico"
+msgstr "Traffic"
+
+#: vista.js
+msgid "Primera vez"
+msgstr "First seen"
+
+#: vista.js
+msgid "%d clientes"
+msgstr "%d clients"
+
+#: vista.js
+msgid "Últimas 24 horas"
+msgstr "Last 24 hours"
+
+#: vista.js
+msgid "Pulsa una aplicación para ver qué clientes la usan o la han usado."
+msgstr "Click an application to see which clients use or have used it."
+
+#: vista.js
+msgid "Ahora"
+msgstr "Now"
+
+#: vista.js
+msgid "Aplicaciones principales"
+msgstr "Top applications"
+
+#: vista.js
+msgid "Última actividad"
+msgstr "Last activity"
+
+#: vista.js
+msgid "Sitios"
+msgstr "Sites"
+
+#: vista.js
+msgid "Desde"
+msgstr "From"
+
+#: vista.js
+msgid "%s → %s (%s)"
+msgstr "%s → %s (%s)"
+
+#: vista.js
+msgid "vigilado"
+msgstr "watched"
+
+#: vista.js
+msgid "Última salida a internet: %s (%s)"
+msgstr "Last internet access: %s (%s)"
+
+#: vista.js
+msgid "Sin salidas a internet registradas"
+msgstr "No internet access recorded"
+
+#: vista.js
+msgid "%d bloqueo(s)"
+msgstr "%d block(s)"
+
+#: vista.js
+msgid "Cargando…"
+msgstr "Loading…"
+
+#: vista.js
+msgid "Últimas 24 horas por cliente"
+msgstr "Last 24 hours by client"
+
+#: vista.js
+msgid "Pulsa un cliente para ver todas las aplicaciones que ha usado y los sitios."
+msgstr "Click a client to see every application and site it has used."
+
+#: vista.js
+msgid "Sitio / destino"
+msgstr "Site / destination"
+
+#: vista.js
+msgid "Velocidad"
+msgstr "Speed"
+
+#: vista.js
+msgid "Transferido"
+msgstr "Transferred"
+
+#: vista.js
+msgid "Nombre recordado de una conexión anterior a esta IP"
+msgstr "Name remembered from an earlier connection to this IP"
+
+#: vista.js
+msgid "recordado"
+msgstr "remembered"
+
+#: vista.js
+msgid "Nombre obtenido por DNS inverso de la IP"
+msgstr "Name obtained from reverse DNS of the IP"
+
+#: vista.js
+msgid "Ocultar las conexiones"
+msgstr "Hide the connections"
+
+#: vista.js
+msgid "Ver las %d conexiones"
+msgstr "Show the %d connections"
+
+#: vista.js
+msgid "%d conexiones agrupadas"
+msgstr "%d grouped connections"
+
+#: vista.js
+msgid "%s y %d destinos más"
+msgstr "%s and %d more destinations"
+
+#: vista.js
+msgid "… y %d conexiones más (se muestran las %d más activas)"
+msgstr "… and %d more connections (the %d most active are shown)"
+
+#: vista.js
+msgid "%d conexiones abiertas ahora mismo, agrupadas por cliente y aplicación (%d grupos). Pulsa + para ver las conexiones de un grupo. Se actualiza cada %d s."
+msgstr "%d connections open right now, grouped by client and application (%d groups). Click + to see a group's connections. Refreshes every %d s."
+
+#: vista.js
+msgid "Cuándo"
+msgstr "When"
+
+#: vista.js
+msgid "Sitio"
+msgstr "Site"
+
+#: vista.js
+msgid "La primera vez que cada cliente usó cada aplicación desde que empezó la medición."
+msgstr "The first time each client used each application since measuring began."
+
+#: vista.js
+msgid "Dominio o IP"
+msgstr "Domain or IP"
+
+#: vista.js
+msgid "Puerto"
+msgstr "Port"
+
+#: vista.js
+msgid "La clasificación es automática: por el nombre de la conexión (DNS, SNI, QUIC), por el DNS inverso, y por la red del proveedor (Google, Meta, Amazon, Akamai, Cloudflare…). Los sitios sin firma se agrupan solos por su dominio. Aquí solo queda lo que no se pudo identificar de ninguna forma; «Asignar» es opcional, por si quieres corregir algo a mano."
+msgstr "Classification is automatic: by the connection name (DNS, SNI, QUIC), by reverse DNS, and by the provider's network (Google, Meta, Amazon, Akamai, Cloudflare…). Sites without a signature are grouped by their domain automatically. Only what could not be identified in any way is left here; \"Assign\" is optional, in case you want to correct something by hand."
+
+#: vista.js
+msgid "DNS inverso (PTR)"
+msgstr "Reverse DNS (PTR)"
+
+#: vista.js
+msgid "Asignar…"
+msgstr "Assign…"
+
+#: vista.js
+msgid "Nombre para %s"
+msgstr "Name for %s"
+
+#: vista.js
+msgid "Déjalo vacío para volver al nombre de la red (DHCP)."
+msgstr "Leave it empty to go back to the network (DHCP) name."
+
+#: vista.js
+msgid "Cancelar"
+msgstr "Cancel"
+
+#: vista.js
+msgid "Guardar"
+msgstr "Save"
+
+#: vista.js
+msgid "Cambiar nombre"
+msgstr "Rename"
+
+#: vista.js
+msgid "Avisa cuando este equipo se conecte a internet o reciba conexiones desde internet (cámaras, NVR, domótica…)"
+msgstr "Alert when this device connects to the internet or receives connections from the internet (cameras, NVR, home automation…)"
+
+#: vista.js
+msgid "Dejar de vigilar"
+msgstr "Stop watching"
+
+#: vista.js
+msgid "Vigilar (no debería salir a internet)"
+msgstr "Watch (should not reach the internet)"
+
+#: vista.js
+msgid "Bloquear una aplicación…"
+msgstr "Block an application…"
+
+#: vista.js
+msgid "p. ej. Netflix o «Trabajo»"
+msgstr "e.g. Netflix or \"Work\""
+
+#: vista.js
+msgid "(la de la aplicación, u «Otros» si es nueva)"
+msgstr "(the application's own, or \"Other\" if new)"
+
+#: vista.js
+msgid "Asignar %s"
+msgstr "Assign %s"
+
+#: vista.js
+msgid "IP"
+msgstr "IP"
+
+#: vista.js
+msgid "Dominio (incluye sus subdominios)"
+msgstr "Domain (includes its subdomains)"
+
+#: vista.js
+msgid "Aplicación (existente o nueva)"
+msgstr "Application (existing or new)"
+
+#: vista.js
+msgid "Categoría"
+msgstr "Category"
+
+#: vista.js
+msgid "PTR: %s"
+msgstr "PTR: %s"
+
+#: vista.js
+msgid "Asignar"
+msgstr "Assign"
+
+#: vista.js
+msgid "Otras: %s"
+msgstr "Other: %s"
+
+#: vista.js
+msgid "Día"
+msgstr "Day"
+
+#: vista.js
+msgid "Quién más"
+msgstr "Top users"
+
+#: vista.js
+msgid "Últimos 8 días"
+msgstr "Last 8 days"
+
+#: vista.js
+msgid "Totales por día, en la RAM del router (se pierden al reiniciar el router). Para guardar meses de historial, usa el archivador del PC. Pulsa un día para ver el detalle."
+msgstr "Daily totals, kept in the router's RAM (lost when the router reboots). To keep months of history, use the PC archiver. Click a day to see the details."
+
+#: vista.js
+msgid "Tipo"
+msgstr "Type"
+
+#: vista.js
+msgid "Aviso"
+msgstr "Alert"
+
+#: vista.js
+msgid "Todo lo que el router ha detectado. Para recibirlo en el móvil, configura ntfy o Telegram en la pestaña Control. Cada aviso se repite como mucho una vez al día."
+msgstr "Everything the router has detected. To get it on your phone, set up ntfy or Telegram in the Control tab. Each alert repeats at most once a day."
+
+#: vista.js
+msgid "¿Borrar la lista de avisos?"
+msgstr "Delete the alert list?"
+
+#: vista.js
+msgid "Borrar avisos"
+msgstr "Delete alerts"
+
+#: vista.js
+msgid "Sin avisos"
+msgstr "No alerts"
+
+#: vista.js
+msgid "p. ej. TikTok"
+msgstr "e.g. TikTok"
+
+#: vista.js
+msgid "todo el día"
+msgstr "all day"
+
+#: vista.js
+msgid "todos los días"
+msgstr "every day"
+
+#: vista.js
+msgid "desactivada"
+msgstr "disabled"
+
+#: vista.js
+msgid "bloqueando ahora"
+msgstr "blocking now"
+
+#: vista.js
+msgid "fuera de horario"
+msgstr "outside schedule"
+
+#: vista.js
+msgid "%d paquetes"
+msgstr "%d packets"
+
+#: vista.js
+msgid "Activar"
+msgstr "Enable"
+
+#: vista.js
+msgid "Desactivar"
+msgstr "Disable"
+
+#: vista.js
+msgid "¿Borrar esta regla?"
+msgstr "Delete this rule?"
+
+#: vista.js
+msgid "Borrar"
+msgstr "Delete"
+
+#: vista.js
+msgid "Bloquear aplicaciones por cliente y horario"
+msgstr "Block applications by client and schedule"
+
+#: vista.js
+msgid "Error de nftables: %s"
+msgstr "nftables error: %s"
+
+#: vista.js
+msgid "El router aprende las IPs de cada aplicación de sus consultas DNS y conexiones, y rechaza el tráfico del cliente hacia ellas en ese horario. Algunas aplicaciones comparten servidores (p. ej. Instagram y WhatsApp usan los de Meta): bloquear una puede afectar a otra. El acceso al router nunca se bloquea."
+msgstr "The router learns each application's IPs from its DNS queries and connections, and rejects the client's traffic to them during that schedule. Some applications share servers (e.g. Instagram and WhatsApp use Meta's): blocking one may affect another. Access to the router is never blocked."
+
+#: vista.js
+msgid "Horario"
+msgstr "Schedule"
+
+#: vista.js
+msgid "Estado"
+msgstr "Status"
+
+#: vista.js
+msgid "Rechazados"
+msgstr "Rejected"
+
+#: vista.js
+msgid "Sin reglas"
+msgstr "No rules"
+
+#: vista.js
+msgid "Hasta"
+msgstr "To"
+
+#: vista.js
+msgid "Días"
+msgstr "Days"
+
+#: vista.js
+msgid "Elige una aplicación de la lista."
+msgstr "Choose an application from the list."
+
+#: vista.js
+msgid "Marca al menos un día."
+msgstr "Select at least one day."
+
+#: vista.js
+msgid "Añadir regla"
+msgstr "Add rule"
+
+#: vista.js
+msgid "«Desde» igual a «hasta» = todo el día. Si «hasta» es menor que «desde», la regla cruza la medianoche (p. ej. 22:00–07:00)."
+msgstr "\"From\" equal to \"to\" = all day. If \"to\" is earlier than \"from\", the rule crosses midnight (e.g. 22:00–07:00)."
+
+#: vista.js
+msgid "Equipo nuevo en la red"
+msgstr "New device on the network"
+
+#: vista.js
+msgid "Equipos vigilados que salen a internet"
+msgstr "Watched devices reaching the internet"
+
+#: vista.js
+msgid "Equipos que usan su propio DNS"
+msgstr "Devices using their own DNS"
+
+#: vista.js
+msgid "Un cliente usa una aplicación por primera vez"
+msgstr "A client uses an application for the first time"
+
+#: vista.js
+msgid "Avisos al móvil"
+msgstr "Phone alerts"
+
+#: vista.js
+msgid "ntfy: instala la app ntfy, suscríbete a un tema con un nombre difícil de adivinar y pega aquí su dirección. Telegram: crea un bot con @BotFather y pon su token y tu chat_id. Como mucho se envían 10 avisos cada 10 minutos."
+msgstr "ntfy: install the ntfy app, subscribe to a topic with a hard-to-guess name and paste its address here. Telegram: create a bot with @BotFather and enter its token and your chat_id. At most 10 alerts are sent every 10 minutes."
+
+#: vista.js
+msgid "Dirección de ntfy"
+msgstr "ntfy address"
+
+#: vista.js
+msgid "Token del bot de Telegram"
+msgstr "Telegram bot token"
+
+#: vista.js
+msgid "chat_id de Telegram"
+msgstr "Telegram chat_id"
+
+#: vista.js
+msgid "Avisar si un cliente pasa de"
+msgstr "Alert if a client exceeds"
+
+#: vista.js
+msgid "GB en una hora (0 = no)"
+msgstr "GB in one hour (0 = off)"
+
+#: vista.js
+msgid "Aviso de prueba enviado. Si no llega, revisa la dirección o el token."
+msgstr "Test alert sent. If it does not arrive, check the address or the token."
+
+#: vista.js
+msgid "No hay ningún destino configurado."
+msgstr "No destination is configured."
+
+#: vista.js
+msgid "Guardar y enviar prueba"
+msgstr "Save and send test"
+
+#: vista.js
+msgid "Firmas propias"
+msgstr "Custom signatures"
+
+#: vista.js
+msgid "Lo que has asignado desde «Sin clasificar» (archivo /etc/flujos/firmas-extra.json)."
+msgstr "What you have assigned from \"Unclassified\" (file /etc/flujos/firmas-extra.json)."
+
+#: vista.js
+msgid "Dominios e IPs"
+msgstr "Domains and IPs"
+
+#: vista.js
+msgid "Quitar"
+msgstr "Remove"
+
+#: vista.js
+msgid "Ninguna todavía"
+msgstr "None yet"
+
+#: vista.js
+msgid "Seguridad"
+msgstr "Security"
+
+#: vista.js
+msgid "Equipos que resuelven nombres sin pasar por el DNS del router (se saltan cualquier filtrado por DNS), y equipos vigilados. Para vigilar uno, ábrelo en la pestaña Clientes."
+msgstr "Devices that resolve names without going through the router's DNS (they bypass any DNS filtering), and watched devices. To watch one, open it in the Clients tab."
+
+#: vista.js
+msgid "Qué"
+msgstr "What"
+
+#: vista.js
+msgid "Detalle"
+msgstr "Detail"
+
+#: vista.js
+msgid "última salida a internet: %s"
+msgstr "last internet access: %s"
+
+#: vista.js
+msgid "sin salidas a internet"
+msgstr "no internet access"
+
+#: vista.js
+msgid "Nada que señalar"
+msgstr "Nothing to report"
+
+#: vista.js
+msgid "Esta pestaña no se actualiza sola, para no borrar lo que estés escribiendo."
+msgstr "This tab does not refresh by itself, so it will not erase what you are typing."
+
+#: vista.js
+msgid "Respuesta inválida en la llamada %d"
+msgstr "Invalid response in call %d"
+
+#: vista.js
+msgid "Tu sesión no tiene permiso para ver los flujos."
+msgstr "Your session is not allowed to view the flows."
+
+#: vista.js
+msgid "El servicio flujos no está en marcha."
+msgstr "The flujos service is not running."
+
+#: vista.js
+msgid "El servicio flujos no responde."
+msgstr "The flujos service is not responding."
+
+#: vista.js
+msgid "Cierra sesión en LuCI y vuelve a entrar: los permisos de una aplicación recién instalada se cargan al iniciar sesión."
+msgstr "Log out of LuCI and log back in: the permissions of a newly installed application are loaded at login."
+
+#: vista.js
+msgid "Inícialo en Sistema › Arranque (servicio «flujos»)."
+msgstr "Start it in System › Startup (service \"flujos\")."
+
+#: vista.js
+msgid "Flujos de red"
+msgstr "Network flows"
+
+#: vista.js
+msgid "Qué aplicación usa cada equipo de la red, sin inspeccionar el contenido. Todo se guarda en la memoria del router."
+msgstr "Which application each device on the network is using, without inspecting content. Everything is kept in the router's memory."
+
+#: flujosd.uc
+msgid "%s lleva más de %s GB en la última hora"
+msgstr "%s has used more than %s GB in the last hour"
+
+#: flujosd.uc
+msgid "DNS cifrado (DoT)"
+msgstr "Encrypted DNS (DoT)"
+
+#: flujosd.uc
+msgid "DNS directo"
+msgstr "Direct DNS"
+
+#: flujosd.uc
+msgid "DNS por HTTPS (DoH)"
+msgstr "DNS over HTTPS (DoH)"
+
+#: flujosd.uc
+msgid "%s usa su propio DNS (%s → %s), sin pasar por el router"
+msgstr "%s uses its own DNS (%s → %s), bypassing the router"
+
+#: flujosd.uc
+msgid "Acceso desde internet a %s (puerto %s) desde %s"
+msgstr "Access from the internet to %s (port %s) from %s"
+
+#: flujosd.uc
+msgid "%s (vigilado) se conectó a internet: %s %s/%s"
+msgstr "%s (watched) connected to the internet: %s %s/%s"
+
+#: flujosd.uc
+msgid "Equipo nuevo en la red: %s (%s, %s, MAC privada)"
+msgstr "New device on the network: %s (%s, %s, private MAC)"
+
+#: flujosd.uc
+msgid "Equipo nuevo en la red: %s (%s, %s)"
+msgstr "New device on the network: %s (%s, %s)"
+
+#: flujosd.uc
+msgid "sin nombre"
+msgstr "unnamed"
+
+#: flujosd.uc
+msgid "%s usó %s por primera vez"
+msgstr "%s used %s for the first time"
+
+#: flujosd.uc
+msgid "no existe"
+msgstr "does not exist"
+
+#: flujosd.uc
+msgid "datos inválidos"
+msgstr "invalid data"
+
+#: flujosd.uc
+msgid "Prueba de avisos de Zebes Flujos: funciona."
+msgstr "Zebes Flujos alert test: it works."
+
+#: flujosd.uc
+msgid "cliente inválido"
+msgstr "invalid client"
+
+#: flujosd.uc
+msgid "aplicación inválida"
+msgstr "invalid application"
+
+#: flujosd.uc
+msgid "horario inválido (HH:MM)"
+msgstr "invalid schedule (HH:MM)"
+
+#: flujosd.uc
+msgid "máximo 50 reglas"
+msgstr "50 rules maximum"
+
+#: flujosd.uc
+msgid "nombre de aplicación inválido"
+msgstr "invalid application name"
+
+#: flujosd.uc
+msgid "categoría inválida"
+msgstr "invalid category"
+
+#: flujosd.uc
+msgid "dominio o IP inválido"
+msgstr "invalid domain or IP"
+
+#: flujosd.uc
+msgid "firmas-extra.json no es JSON válido; corrígelo a mano"
+msgstr "firmas-extra.json is not valid JSON; fix it by hand"
+
+#: flujosd.uc
+msgid "no se pudo escribir el archivo de firmas"
+msgstr "could not write the signatures file"
+
+#: categoría
+msgid "Video"
+msgstr "Video"
+
+#: categoría
+msgid "Música"
+msgstr "Music"
+
+#: categoría
+msgid "Mensajería"
+msgstr "Messaging"
+
+#: categoría
+msgid "Videollamadas"
+msgstr "Video calls"
+
+#: categoría
+msgid "Redes sociales"
+msgstr "Social media"
+
+#: categoría
+msgid "Juegos"
+msgstr "Games"
+
+#: categoría
+msgid "Búsqueda"
+msgstr "Search"
+
+#: categoría
+msgid "Correo"
+msgstr "Email"
+
+#: categoría
+msgid "Nube"
+msgstr "Cloud"
+
+#: categoría
+msgid "Desarrollo"
+msgstr "Development"
+
+#: categoría
+msgid "Productividad"
+msgstr "Productivity"
+
+#: categoría
+msgid "IA"
+msgstr "AI"
+
+#: categoría
+msgid "Actualizaciones"
+msgstr "Updates"
+
+#: categoría
+msgid "Sistema"
+msgstr "System"
+
+#: categoría
+msgid "Compras"
+msgstr "Shopping"
+
+#: categoría
+msgid "Domótica"
+msgstr "Home automation"
+
+#: categoría
+msgid "Finanzas"
+msgstr "Finance"
+
+#: categoría
+msgid "Publicidad"
+msgstr "Advertising"
+
+#: categoría
+msgid "CDN"
+msgstr "CDN"
+
+#: categoría
+msgid "Información"
+msgstr "Information"
+
+#: categoría
+msgid "Administración"
+msgstr "Administration"
+
+#: categoría
+msgid "Local"
+msgstr "Local"
+
+#: categoría
+msgid "Descargas"
+msgstr "Downloads"
+
+#: categoría
+msgid "Sitios web"
+msgstr "Websites"
+
+#: aplicación
+msgid "HTTP (sin nombre)"
+msgstr "HTTP (unnamed)"
+
+#: aplicación
+msgid "HTTPS (sin nombre)"
+msgstr "HTTPS (unnamed)"
+
+#: aplicación
+msgid "Otros sitios"
+msgstr "Other sites"
+
+#: aplicación
+msgid "QUIC (sin nombre)"
+msgstr "QUIC (unnamed)"
+
+#: aplicación
+msgid "Red local"
+msgstr "Local network"
+
+#: aplicación
+msgid "Router"
+msgstr "Router"
+
+#: aplicación
+msgid "Router (LuCI)"
+msgstr "Router (LuCI)"
+
+#: aplicación
+msgid "Servicios internos"
+msgstr "Internal services"
+
+#: aplicación
+msgid "Sin identificar"
+msgstr "Unidentified"
+
+#: aplicación
+msgid "Radio en línea"
+msgstr "Online radio"
+
+#: aplicación
+msgid "Meta (servicios)"
+msgstr "Meta (services)"
+
+#: aplicación
+msgid "Google Drive / Fotos"
+msgstr "Google Drive / Photos"
+
+#: aplicación
+msgid "Microsoft (sistema)"
+msgstr "Microsoft (system)"
+
+#: aplicación
+msgid "Apple (sistema)"
+msgstr "Apple (system)"
+
+#: aplicación
+msgid "Android (sistema)"
+msgstr "Android (system)"
+
+#: aplicación
+msgid "DNS cifrado"
+msgstr "Encrypted DNS"
+
+#: aplicación
+msgid "Cámaras / NVR"
+msgstr "Cameras / NVR"
+
+#: aplicación
+msgid "Publicidad y rastreo"
+msgstr "Ads and tracking"
+
+#: aplicación
+msgid "Noticias"
+msgstr "News"
+
+#: aplicación
+msgid "Escritorio remoto"
+msgstr "Remote desktop"
+
+#: aplicación
+msgid "Llamadas (STUN/WebRTC)"
+msgstr "Calls (STUN/WebRTC)"
+
+#: aplicación
+msgid "MQTT (domótica)"
+msgstr "MQTT (home automation)"
+
+#: aplicación
+msgid "Transmisión en vivo (RTMP)"
+msgstr "Live streaming (RTMP)"
+
+#: aplicación
+msgid "Nube (Oracle)"
+msgstr "Cloud (Oracle)"
+
+#: aplicación
+msgid "Nube (DigitalOcean)"
+msgstr "Cloud (DigitalOcean)"
+
+#: aplicación
+msgid "Nube (Hetzner)"
+msgstr "Cloud (Hetzner)"
+
+#: aplicación
+msgid "Nube (OVH)"
+msgstr "Cloud (OVH)"
+
+#: aplicación
+msgid "Nube (Linode)"
+msgstr "Cloud (Linode)"
+

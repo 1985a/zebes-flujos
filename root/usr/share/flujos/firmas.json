@@ -1,0 +1,1530 @@
+{
+	"apps": {
+		"YouTube": {
+			"c": "Video",
+			"d": [
+				"youtube.com",
+				"youtu.be",
+				"googlevideo.com",
+				"ytimg.com",
+				"youtube-nocookie.com",
+				"youtubei.googleapis.com",
+				"youtubekids.com",
+				"yt3.ggpht.com"
+			]
+		},
+		"Netflix": {
+			"c": "Video",
+			"d": [
+				"netflix.com",
+				"netflix.net",
+				"nflxvideo.net",
+				"nflximg.net",
+				"nflximg.com",
+				"nflxso.net",
+				"nflxext.com"
+			]
+		},
+		"Prime Video": {
+			"c": "Video",
+			"d": [
+				"primevideo.com",
+				"aiv-cdn.net",
+				"aiv-delivery.net",
+				"amazonvideo.com",
+				"pv-cdn.net",
+				"media-amazon.com",
+				"atv-ps.amazon.com",
+				"atv-ext.amazon.com"
+			]
+		},
+		"Disney+": {
+			"c": "Video",
+			"d": [
+				"disneyplus.com",
+				"disney-plus.net",
+				"dssott.com",
+				"bamgrid.com",
+				"disneystreaming.com"
+			]
+		},
+		"Max": {
+			"c": "Video",
+			"d": [
+				"max.com",
+				"hbomax.com",
+				"hbo.com",
+				"hbomaxcdn.com",
+				"discomax.com"
+			]
+		},
+		"Twitch": {
+			"c": "Video",
+			"d": [
+				"twitch.tv",
+				"ttvnw.net",
+				"jtvnw.net",
+				"twitchcdn.net",
+				"twitchsvc.net",
+				"live-video.net"
+			]
+		},
+		"Kick": {
+			"c": "Video",
+			"d": [
+				"kick.com"
+			]
+		},
+		"Crunchyroll": {
+			"c": "Video",
+			"d": [
+				"crunchyroll.com",
+				"vrv.co"
+			]
+		},
+		"Paramount+": {
+			"c": "Video",
+			"d": [
+				"paramountplus.com",
+				"cbsivideo.com",
+				"cbsi.com"
+			]
+		},
+		"Apple TV": {
+			"c": "Video",
+			"d": [
+				"tv.apple.com",
+				"hls.itunes.apple.com",
+				"play-edge.itunes.apple.com"
+			]
+		},
+		"Pluto TV": {
+			"c": "Video",
+			"d": [
+				"pluto.tv"
+			]
+		},
+		"Vix": {
+			"c": "Video",
+			"d": [
+				"vix.com"
+			]
+		},
+		"Plex": {
+			"c": "Video",
+			"d": [
+				"plex.tv",
+				"plex.direct",
+				"plex.bz"
+			]
+		},
+		"Jellyfin": {
+			"c": "Video",
+			"d": [
+				"jellyfin.org"
+			]
+		},
+		"Fire TV": {
+			"c": "Video",
+			"d": [
+				"firetvcaptiveportal.com",
+				"amcs-tachyon.com",
+				"device-metrics-us.amazon.com",
+				"a2z.com"
+			]
+		},
+		"Google TV": {
+			"c": "Video",
+			"d": [
+				"androidtvchannels-pa.googleapis.com",
+				"androidtvwatsonfe-pa.googleapis.com"
+			]
+		},
+		"Roku": {
+			"c": "Video",
+			"d": [
+				"roku.com",
+				"rokutime.com"
+			]
+		},
+		"Vimeo": {
+			"c": "Video",
+			"d": [
+				"vimeo.com",
+				"vimeocdn.com"
+			]
+		},
+		"Spotify": {
+			"c": "Música",
+			"d": [
+				"spotify.com",
+				"scdn.co",
+				"spotifycdn.com",
+				"spotifycdn.net",
+				"spotilocal.com",
+				"audio-ak-spotify-com.akamaized.net",
+				"pscdn.co"
+			]
+		},
+		"YouTube Music": {
+			"c": "Música",
+			"d": [
+				"music.youtube.com"
+			]
+		},
+		"Apple Music": {
+			"c": "Música",
+			"d": [
+				"music.apple.com",
+				"aod.itunes.apple.com",
+				"mzstatic.com"
+			]
+		},
+		"Deezer": {
+			"c": "Música",
+			"d": [
+				"deezer.com",
+				"dzcdn.net"
+			]
+		},
+		"SoundCloud": {
+			"c": "Música",
+			"d": [
+				"soundcloud.com",
+				"sndcdn.com"
+			]
+		},
+		"Tidal": {
+			"c": "Música",
+			"d": [
+				"tidal.com",
+				"tidalhifi.com"
+			]
+		},
+		"Radio en línea": {
+			"c": "Música",
+			"d": [
+				"tunein.com",
+				"radio-browser.info",
+				"streamtheworld.com",
+				"zeno.fm",
+				"shoutcast.com",
+				"icecast.org",
+				"radio.net"
+			]
+		},
+		"WhatsApp": {
+			"c": "Mensajería",
+			"d": [
+				"whatsapp.com",
+				"whatsapp.net",
+				"wa.me"
+			]
+		},
+		"Telegram": {
+			"c": "Mensajería",
+			"d": [
+				"telegram.org",
+				"t.me",
+				"telegram.me",
+				"tdesktop.com",
+				"telesco.pe"
+			],
+			"cidr": [
+				"91.108.4.0/22",
+				"91.108.8.0/22",
+				"91.108.12.0/22",
+				"91.108.16.0/22",
+				"91.108.56.0/22",
+				"149.154.160.0/20",
+				"95.161.64.0/20"
+			]
+		},
+		"Signal": {
+			"c": "Mensajería",
+			"d": [
+				"signal.org",
+				"whispersystems.org",
+				"signal.art"
+			]
+		},
+		"Messenger": {
+			"c": "Mensajería",
+			"d": [
+				"messenger.com",
+				"m.me"
+			]
+		},
+		"Discord": {
+			"c": "Mensajería",
+			"d": [
+				"discord.com",
+				"discord.gg",
+				"discordapp.com",
+				"discordapp.net",
+				"discord.media",
+				"discordcdn.com"
+			]
+		},
+		"Slack": {
+			"c": "Mensajería",
+			"d": [
+				"slack.com",
+				"slack-edge.com",
+				"slack-msgs.com",
+				"slack-files.com"
+			]
+		},
+		"Zoom": {
+			"c": "Videollamadas",
+			"d": [
+				"zoom.us",
+				"zoom.com",
+				"zoomgov.com",
+				"zoomcdn.com"
+			]
+		},
+		"Google Meet": {
+			"c": "Videollamadas",
+			"d": [
+				"meet.google.com",
+				"meetings.googleapis.com",
+				"meet.googleapis.com"
+			]
+		},
+		"Microsoft Teams": {
+			"c": "Videollamadas",
+			"d": [
+				"teams.microsoft.com",
+				"teams.live.com",
+				"skype.com",
+				"skypeforbusiness.com",
+				"lync.com",
+				"teams.cdn.office.net"
+			]
+		},
+		"FaceTime": {
+			"c": "Videollamadas",
+			"d": [
+				"facetime.apple.com"
+			]
+		},
+		"Facebook": {
+			"c": "Redes sociales",
+			"d": [
+				"facebook.com",
+				"fbcdn.net",
+				"fb.com",
+				"fb.me",
+				"fbsbx.com",
+				"facebook.net"
+			]
+		},
+		"Instagram": {
+			"c": "Redes sociales",
+			"d": [
+				"instagram.com",
+				"cdninstagram.com",
+				"ig.me"
+			]
+		},
+		"Threads": {
+			"c": "Redes sociales",
+			"d": [
+				"threads.net",
+				"threads.com"
+			]
+		},
+		"TikTok": {
+			"c": "Redes sociales",
+			"d": [
+				"tiktok.com",
+				"tiktokv.com",
+				"tiktokcdn.com",
+				"tiktokcdn-us.com",
+				"ttwstatic.com",
+				"byteoversea.com",
+				"ibytedtos.com",
+				"ibyteimg.com",
+				"muscdn.com",
+				"musical.ly",
+				"tiktokw.us",
+				"tiktokv.us"
+			]
+		},
+		"X (Twitter)": {
+			"c": "Redes sociales",
+			"d": [
+				"twitter.com",
+				"x.com",
+				"twimg.com",
+				"t.co"
+			]
+		},
+		"Reddit": {
+			"c": "Redes sociales",
+			"d": [
+				"reddit.com",
+				"redd.it",
+				"redditmedia.com",
+				"redditstatic.com"
+			]
+		},
+		"Pinterest": {
+			"c": "Redes sociales",
+			"d": [
+				"pinterest.com",
+				"pinimg.com"
+			]
+		},
+		"Snapchat": {
+			"c": "Redes sociales",
+			"d": [
+				"snapchat.com",
+				"snap.com",
+				"sc-cdn.net",
+				"snapkit.com",
+				"sc-static.net"
+			]
+		},
+		"LinkedIn": {
+			"c": "Redes sociales",
+			"d": [
+				"linkedin.com",
+				"licdn.com"
+			]
+		},
+		"Bluesky": {
+			"c": "Redes sociales",
+			"d": [
+				"bsky.app",
+				"bsky.social",
+				"bsky.network"
+			]
+		},
+		"Meta (servicios)": {
+			"c": "Redes sociales",
+			"d": [
+				"meta.com",
+				"oculus.com"
+			]
+		},
+		"Steam": {
+			"c": "Juegos",
+			"d": [
+				"steampowered.com",
+				"steamcommunity.com",
+				"steamcontent.com",
+				"steamstatic.com",
+				"steamserver.net",
+				"steamgames.com",
+				"steamusercontent.com",
+				"valvesoftware.com",
+				"steamchina.com"
+			]
+		},
+		"Epic Games": {
+			"c": "Juegos",
+			"d": [
+				"epicgames.com",
+				"epicgames.dev",
+				"unrealengine.com",
+				"fortnite.com",
+				"epicgames.net"
+			]
+		},
+		"PlayStation": {
+			"c": "Juegos",
+			"d": [
+				"playstation.com",
+				"playstation.net",
+				"sonyentertainmentnetwork.com",
+				"scea.com"
+			]
+		},
+		"Xbox": {
+			"c": "Juegos",
+			"d": [
+				"xboxlive.com",
+				"xbox.com",
+				"xboxab.com",
+				"gamepass.com",
+				"xboxservices.com"
+			]
+		},
+		"Nintendo": {
+			"c": "Juegos",
+			"d": [
+				"nintendo.com",
+				"nintendo.net",
+				"nintendo.co.jp",
+				"nintendowifi.net"
+			]
+		},
+		"Riot Games": {
+			"c": "Juegos",
+			"d": [
+				"riotgames.com",
+				"leagueoflegends.com",
+				"riotcdn.net",
+				"valorant.com"
+			]
+		},
+		"Battle.net": {
+			"c": "Juegos",
+			"d": [
+				"battle.net",
+				"blizzard.com",
+				"blzstatic.cn",
+				"bnet.163.com"
+			]
+		},
+		"EA": {
+			"c": "Juegos",
+			"d": [
+				"ea.com",
+				"origin.com",
+				"eaassets-a.akamaihd.net"
+			]
+		},
+		"Roblox": {
+			"c": "Juegos",
+			"d": [
+				"roblox.com",
+				"rbxcdn.com",
+				"rbx.com"
+			]
+		},
+		"Minecraft": {
+			"c": "Juegos",
+			"d": [
+				"minecraft.net",
+				"mojang.com",
+				"minecraftservices.com"
+			]
+		},
+		"GOG": {
+			"c": "Juegos",
+			"d": [
+				"gog.com",
+				"gog-statics.com"
+			]
+		},
+		"Ubisoft": {
+			"c": "Juegos",
+			"d": [
+				"ubi.com",
+				"ubisoft.com",
+				"ubisoftconnect.com"
+			]
+		},
+		"RetroArch": {
+			"c": "Juegos",
+			"d": [
+				"libretro.com",
+				"retroachievements.org"
+			]
+		},
+		"Free Fire / Garena": {
+			"c": "Juegos",
+			"d": [
+				"garena.com",
+				"freefiremobile.com",
+				"ff.garena.com"
+			]
+		},
+		"Call of Duty / Activision": {
+			"c": "Juegos",
+			"d": [
+				"callofduty.com",
+				"activision.com",
+				"demonware.net"
+			]
+		},
+		"GeForce NOW": {
+			"c": "Juegos",
+			"d": [
+				"geforcenow.com",
+				"nvidiagrid.net"
+			]
+		},
+		"Google": {
+			"c": "Búsqueda",
+			"d": [
+				"google.com",
+				"gstatic.com",
+				"googleapis.com",
+				"googleusercontent.com",
+				"ggpht.com",
+				"gvt1.com",
+				"gvt2.com",
+				"1e100.net",
+				"googletagmanager.com"
+			]
+		},
+		"Bing": {
+			"c": "Búsqueda",
+			"d": [
+				"bing.com",
+				"bing.net"
+			]
+		},
+		"DuckDuckGo": {
+			"c": "Búsqueda",
+			"d": [
+				"duckduckgo.com"
+			]
+		},
+		"Gmail": {
+			"c": "Correo",
+			"d": [
+				"mail.google.com",
+				"gmail.com",
+				"inbox.google.com"
+			]
+		},
+		"Outlook": {
+			"c": "Correo",
+			"d": [
+				"outlook.com",
+				"outlook.office.com",
+				"outlook.office365.com",
+				"hotmail.com",
+				"live.com"
+			]
+		},
+		"Proton": {
+			"c": "Correo",
+			"d": [
+				"proton.me",
+				"protonmail.com",
+				"protonmail.ch",
+				"protonvpn.com"
+			]
+		},
+		"Yahoo": {
+			"c": "Correo",
+			"d": [
+				"yahoo.com",
+				"yimg.com"
+			]
+		},
+		"Google Drive / Fotos": {
+			"c": "Nube",
+			"d": [
+				"drive.google.com",
+				"docs.google.com",
+				"photos.google.com",
+				"drive-thirdparty.googleusercontent.com",
+				"lh3.googleusercontent.com"
+			]
+		},
+		"iCloud": {
+			"c": "Nube",
+			"d": [
+				"icloud.com",
+				"icloud-content.com",
+				"apple-cloudkit.com"
+			]
+		},
+		"OneDrive": {
+			"c": "Nube",
+			"d": [
+				"onedrive.com",
+				"onedrive.live.com",
+				"1drv.com",
+				"sharepoint.com",
+				"storage.live.com"
+			]
+		},
+		"Dropbox": {
+			"c": "Nube",
+			"d": [
+				"dropbox.com",
+				"dropboxapi.com",
+				"dropboxusercontent.com",
+				"dropboxstatic.com"
+			]
+		},
+		"MEGA": {
+			"c": "Nube",
+			"d": [
+				"mega.nz",
+				"mega.co.nz",
+				"mega.io"
+			]
+		},
+		"GitHub": {
+			"c": "Desarrollo",
+			"d": [
+				"github.com",
+				"githubusercontent.com",
+				"githubassets.com",
+				"github.io",
+				"ghcr.io"
+			]
+		},
+		"GitLab": {
+			"c": "Desarrollo",
+			"d": [
+				"gitlab.com"
+			]
+		},
+		"Docker": {
+			"c": "Desarrollo",
+			"d": [
+				"docker.com",
+				"docker.io"
+			]
+		},
+		"Microsoft 365": {
+			"c": "Productividad",
+			"d": [
+				"office.com",
+				"office.net",
+				"office365.com",
+				"microsoft365.com",
+				"officeapps.live.com"
+			]
+		},
+		"Notion": {
+			"c": "Productividad",
+			"d": [
+				"notion.so",
+				"notion.com",
+				"notion-static.com"
+			]
+		},
+		"Canva": {
+			"c": "Productividad",
+			"d": [
+				"canva.com"
+			]
+		},
+		"Claude": {
+			"c": "IA",
+			"d": [
+				"claude.ai",
+				"anthropic.com",
+				"claude.com",
+				"claudeusercontent.com"
+			]
+		},
+		"ChatGPT": {
+			"c": "IA",
+			"d": [
+				"openai.com",
+				"chatgpt.com",
+				"oaistatic.com",
+				"oaiusercontent.com"
+			]
+		},
+		"Gemini": {
+			"c": "IA",
+			"d": [
+				"gemini.google.com",
+				"generativelanguage.googleapis.com",
+				"aistudio.google.com"
+			]
+		},
+		"Copilot": {
+			"c": "IA",
+			"d": [
+				"copilot.microsoft.com",
+				"githubcopilot.com"
+			]
+		},
+		"Hugging Face": {
+			"c": "IA",
+			"d": [
+				"huggingface.co",
+				"hf.co"
+			]
+		},
+		"Ollama": {
+			"c": "IA",
+			"d": [
+				"ollama.com",
+				"ollama.ai"
+			]
+		},
+		"Windows Update": {
+			"c": "Actualizaciones",
+			"d": [
+				"windowsupdate.com",
+				"update.microsoft.com",
+				"delivery.mp.microsoft.com",
+				"dl.delivery.mp.microsoft.com",
+				"tlu.dl.delivery.mp.microsoft.com",
+				"do.dsp.mp.microsoft.com"
+			]
+		},
+		"Microsoft (sistema)": {
+			"c": "Sistema",
+			"d": [
+				"microsoft.com",
+				"msftconnecttest.com",
+				"msftncsi.com",
+				"msedge.net",
+				"events.data.microsoft.com",
+				"windows.com",
+				"windows.net",
+				"azureedge.net",
+				"msn.com"
+			]
+		},
+		"Apple (sistema)": {
+			"c": "Sistema",
+			"d": [
+				"apple.com",
+				"aaplimg.com",
+				"apple-dns.net",
+				"push.apple.com",
+				"itunes.apple.com",
+				"cdn-apple.com"
+			]
+		},
+		"Google Play": {
+			"c": "Actualizaciones",
+			"d": [
+				"play.googleapis.com",
+				"play.google.com",
+				"android.clients.google.com",
+				"play-fe.googleapis.com",
+				"play-lh.googleusercontent.com"
+			]
+		},
+		"Android (sistema)": {
+			"c": "Sistema",
+			"d": [
+				"android.com",
+				"connectivitycheck.gstatic.com",
+				"mtalk.google.com",
+				"firebaseinstallations.googleapis.com",
+				"fcm.googleapis.com",
+				"android.googleapis.com",
+				"clients4.google.com"
+			]
+		},
+		"Samsung": {
+			"c": "Sistema",
+			"d": [
+				"samsung.com",
+				"samsungcloud.com",
+				"samsungapps.com",
+				"samsungosp.com",
+				"samsungqbe.com",
+				"samsungdm.com"
+			]
+		},
+		"Xiaomi": {
+			"c": "Sistema",
+			"d": [
+				"xiaomi.com",
+				"xiaomi.net",
+				"mi.com",
+				"miui.com",
+				"mi-img.com"
+			]
+		},
+		"Arch Linux": {
+			"c": "Actualizaciones",
+			"d": [
+				"archlinux.org",
+				"pkgbuild.com",
+				"aur.archlinux.org",
+				"mirror.rackspace.com",
+				"geo.mirror.pkgbuild.com"
+			]
+		},
+		"Debian / Ubuntu": {
+			"c": "Actualizaciones",
+			"d": [
+				"debian.org",
+				"ubuntu.com",
+				"canonical.com",
+				"snapcraft.io",
+				"launchpad.net"
+			]
+		},
+		"Flathub": {
+			"c": "Actualizaciones",
+			"d": [
+				"flathub.org"
+			]
+		},
+		"OpenWrt": {
+			"c": "Actualizaciones",
+			"d": [
+				"openwrt.org"
+			]
+		},
+		"Proxmox": {
+			"c": "Actualizaciones",
+			"d": [
+				"proxmox.com"
+			]
+		},
+		"Mozilla": {
+			"c": "Sistema",
+			"d": [
+				"mozilla.org",
+				"mozilla.com",
+				"mozilla.net",
+				"firefox.com",
+				"mozaws.net"
+			]
+		},
+		"Brave": {
+			"c": "Sistema",
+			"d": [
+				"brave.com",
+				"bravesoftware.com"
+			]
+		},
+		"NTP": {
+			"c": "Sistema",
+			"d": [
+				"pool.ntp.org",
+				"time.google.com",
+				"time.apple.com",
+				"time.windows.com",
+				"time.cloudflare.com"
+			]
+		},
+		"DNS cifrado": {
+			"c": "Seguridad",
+			"d": [
+				"dns.google",
+				"cloudflare-dns.com",
+				"one.one.one.one",
+				"dns.quad9.net",
+				"dns.nextdns.io",
+				"doh.opendns.com",
+				"dns.adguard.com",
+				"dns.adguard-dns.com",
+				"mozilla.cloudflare-dns.com",
+				"chrome.cloudflare-dns.com",
+				"doh.dns.apple.com",
+				"dns.controld.com"
+			]
+		},
+		"VPN": {
+			"c": "Seguridad",
+			"d": [
+				"nordvpn.com",
+				"expressvpn.com",
+				"surfshark.com",
+				"mullvad.net",
+				"windscribe.com",
+				"privateinternetaccess.com",
+				"tailscale.com",
+				"tailscale.io",
+				"zerotier.com",
+				"cloudflarewarp.com",
+				"protonvpn.ch"
+			]
+		},
+		"Antivirus": {
+			"c": "Seguridad",
+			"d": [
+				"avast.com",
+				"avg.com",
+				"kaspersky.com",
+				"eset.com",
+				"bitdefender.com",
+				"norton.com",
+				"mcafee.com",
+				"malwarebytes.com"
+			]
+		},
+		"Amazon": {
+			"c": "Compras",
+			"d": [
+				"amazon.com",
+				"amazon.es",
+				"ssl-images-amazon.com",
+				"images-amazon.com",
+				"amazontrust.com"
+			]
+		},
+		"Alexa": {
+			"c": "Domótica",
+			"d": [
+				"alexa.amazon.com",
+				"avs-alexa-na.amazon.com",
+				"amazonalexa.com",
+				"alexa.a2z.com"
+			]
+		},
+		"AliExpress / Temu / Shein": {
+			"c": "Compras",
+			"d": [
+				"aliexpress.com",
+				"aliexpress.us",
+				"alicdn.com",
+				"temu.com",
+				"kwcdn.com",
+				"shein.com",
+				"ltwebstatic.com"
+			]
+		},
+		"Mercado Libre": {
+			"c": "Compras",
+			"d": [
+				"mercadolibre.com",
+				"mlstatic.com"
+			]
+		},
+		"eBay": {
+			"c": "Compras",
+			"d": [
+				"ebay.com",
+				"ebayimg.com"
+			]
+		},
+		"PayPal": {
+			"c": "Finanzas",
+			"d": [
+				"paypal.com",
+				"paypalobjects.com"
+			]
+		},
+		"Cámaras / NVR": {
+			"c": "Domótica",
+			"d": [
+				"reolink.com",
+				"reolink.net",
+				"hik-connect.com",
+				"ezvizlife.com",
+				"dahuap2p.com",
+				"imoulife.com",
+				"p2pcamweb.com",
+				"cloudlinks.cn",
+				"ipcam.so"
+			]
+		},
+		"Smart Life / Tuya": {
+			"c": "Domótica",
+			"d": [
+				"tuya.com",
+				"tuyaus.com",
+				"tuyaeu.com",
+				"smartlife.com",
+				"iotbing.com"
+			]
+		},
+		"Google Home / Nest": {
+			"c": "Domótica",
+			"d": [
+				"nest.com",
+				"home.google.com",
+				"googlehomefoyer-pa.googleapis.com",
+				"dropcam.com"
+			]
+		},
+		"Home Assistant": {
+			"c": "Domótica",
+			"d": [
+				"home-assistant.io",
+				"nabucasa.com",
+				"ui.nabu.casa"
+			]
+		},
+		"Tesla": {
+			"c": "Domótica",
+			"d": [
+				"tesla.com",
+				"teslamotors.com",
+				"tesla.services"
+			]
+		},
+		"Publicidad y rastreo": {
+			"c": "Publicidad",
+			"d": [
+				"doubleclick.net",
+				"googlesyndication.com",
+				"googleadservices.com",
+				"google-analytics.com",
+				"app-measurement.com",
+				"adnxs.com",
+				"adsrvr.org",
+				"criteo.com",
+				"criteo.net",
+				"scorecardresearch.com",
+				"appsflyer.com",
+				"adjust.com",
+				"branch.io",
+				"crashlytics.com",
+				"outbrain.com",
+				"taboola.com",
+				"amazon-adsystem.com",
+				"unityads.unity3d.com",
+				"applovin.com",
+				"applvn.com",
+				"mopub.com",
+				"moatads.com",
+				"pubmatic.com",
+				"rubiconproject.com",
+				"openx.net",
+				"hotjar.com",
+				"mixpanel.com",
+				"segment.io",
+				"braze.com",
+				"onesignal.com",
+				"sentry.io",
+				"newrelic.com",
+				"nr-data.net",
+				"datadoghq.com",
+				"clarity.ms"
+			]
+		},
+		"CDN (Cloudflare)": {
+			"c": "CDN",
+			"d": [
+				"cloudflare.com",
+				"cloudflare.net",
+				"cdnjs.cloudflare.com",
+				"cloudflareinsights.com",
+				"workers.dev",
+				"pages.dev"
+			]
+		},
+		"CDN (Akamai)": {
+			"c": "CDN",
+			"d": [
+				"akamai.net",
+				"akamaihd.net",
+				"akamaized.net",
+				"akamaiedge.net",
+				"edgekey.net",
+				"edgesuite.net",
+				"akadns.net",
+				"akamaitechnologies.com"
+			]
+		},
+		"CDN (Fastly)": {
+			"c": "CDN",
+			"d": [
+				"fastly.net",
+				"fastlylb.net",
+				"fastly.com"
+			]
+		},
+		"Amazon AWS": {
+			"c": "CDN",
+			"d": [
+				"amazonaws.com",
+				"cloudfront.net",
+				"awsstatic.com",
+				"aws.amazon.com"
+			]
+		},
+		"Azure": {
+			"c": "CDN",
+			"d": [
+				"azure.com",
+				"azurefd.net",
+				"azure-dns.com",
+				"trafficmanager.net",
+				"cloudapp.net",
+				"azurewebsites.net",
+				"blob.core.windows.net"
+			]
+		},
+		"Wikipedia": {
+			"c": "Información",
+			"d": [
+				"wikipedia.org",
+				"wikimedia.org",
+				"wikidata.org"
+			]
+		},
+		"Noticias": {
+			"c": "Información",
+			"d": [
+				"diariolibre.com",
+				"cnn.com",
+				"bbc.com",
+				"bbc.co.uk",
+				"nytimes.com",
+				"elpais.com",
+				"infobae.com"
+			]
+		},
+		"Speedtest": {
+			"c": "Sistema",
+			"d": [
+				"speedtest.net",
+				"ookla.com",
+				"fast.com",
+				"librespeed.org",
+				"measurementlab.net"
+			]
+		}
+	},
+	"puertos": [
+		{
+			"proto": "udp",
+			"p": 53,
+			"app": "DNS",
+			"c": "Sistema"
+		},
+		{
+			"proto": "tcp",
+			"p": 53,
+			"app": "DNS",
+			"c": "Sistema"
+		},
+		{
+			"proto": "tcp",
+			"p": 853,
+			"app": "DNS cifrado",
+			"c": "Seguridad"
+		},
+		{
+			"proto": "udp",
+			"p": 853,
+			"app": "DNS cifrado",
+			"c": "Seguridad"
+		},
+		{
+			"proto": "udp",
+			"p": "67-68",
+			"app": "DHCP",
+			"c": "Sistema"
+		},
+		{
+			"proto": "udp",
+			"p": 123,
+			"app": "NTP",
+			"c": "Sistema"
+		},
+		{
+			"proto": "udp",
+			"p": 5353,
+			"app": "mDNS",
+			"c": "Sistema"
+		},
+		{
+			"proto": "udp",
+			"p": 1900,
+			"app": "SSDP / UPnP",
+			"c": "Sistema"
+		},
+		{
+			"proto": "udp",
+			"p": 16720,
+			"app": "usteer (Wi-Fi)",
+			"c": "Sistema"
+		},
+		{
+			"proto": "tcp",
+			"p": 22,
+			"app": "SSH",
+			"c": "Administración"
+		},
+		{
+			"proto": "tcp",
+			"p": 3389,
+			"app": "Escritorio remoto",
+			"c": "Administración"
+		},
+		{
+			"proto": "tcp",
+			"p": "5900-5910",
+			"app": "Escritorio remoto",
+			"c": "Administración"
+		},
+		{
+			"proto": "tcp",
+			"p": 8006,
+			"app": "Proxmox",
+			"c": "Administración"
+		},
+		{
+			"proto": "tcp",
+			"p": 445,
+			"app": "Samba",
+			"c": "Local",
+			"local": true
+		},
+		{
+			"proto": "tcp",
+			"p": 139,
+			"app": "Samba",
+			"c": "Local",
+			"local": true
+		},
+		{
+			"proto": "udp",
+			"p": 51820,
+			"app": "WireGuard",
+			"c": "Seguridad",
+			"local": true
+		},
+		{
+			"proto": "udp",
+			"p": 1194,
+			"app": "OpenVPN",
+			"c": "Seguridad"
+		},
+		{
+			"proto": "udp",
+			"p": "500",
+			"app": "VPN IPsec",
+			"c": "Seguridad"
+		},
+		{
+			"proto": "udp",
+			"p": 4500,
+			"app": "VPN IPsec",
+			"c": "Seguridad"
+		},
+		{
+			"proto": "udp",
+			"p": 41641,
+			"app": "VPN",
+			"c": "Seguridad"
+		},
+		{
+			"proto": "any",
+			"p": "6881-6889",
+			"app": "BitTorrent",
+			"c": "Descargas",
+			"local": true
+		},
+		{
+			"proto": "udp",
+			"p": 7881,
+			"app": "BitTorrent",
+			"c": "Descargas",
+			"local": true
+		},
+		{
+			"proto": "udp",
+			"p": 8881,
+			"app": "BitTorrent",
+			"c": "Descargas",
+			"local": true
+		},
+		{
+			"proto": "any",
+			"p": "4662-4672",
+			"app": "aMule",
+			"c": "Descargas",
+			"local": true
+		},
+		{
+			"proto": "any",
+			"p": "55435-55438",
+			"app": "RetroArch",
+			"c": "Juegos",
+			"local": true
+		},
+		{
+			"proto": "udp",
+			"p": "27000-27100",
+			"app": "Steam",
+			"c": "Juegos"
+		},
+		{
+			"proto": "udp",
+			"p": "3478-3481",
+			"app": "Llamadas (STUN/WebRTC)",
+			"c": "Videollamadas"
+		},
+		{
+			"proto": "udp",
+			"p": "19302-19309",
+			"app": "Google Meet",
+			"c": "Videollamadas"
+		},
+		{
+			"proto": "udp",
+			"p": "50000-50100",
+			"app": "Discord",
+			"c": "Mensajería"
+		},
+		{
+			"proto": "udp",
+			"p": 3074,
+			"app": "Xbox",
+			"c": "Juegos"
+		},
+		{
+			"proto": "udp",
+			"p": "3658-3659",
+			"app": "PlayStation",
+			"c": "Juegos"
+		},
+		{
+			"proto": "udp",
+			"p": "45000-45100",
+			"app": "Nintendo",
+			"c": "Juegos"
+		},
+		{
+			"proto": "tcp",
+			"p": 5228,
+			"app": "Android (sistema)",
+			"c": "Sistema"
+		},
+		{
+			"proto": "tcp",
+			"p": 5223,
+			"app": "Apple (sistema)",
+			"c": "Sistema"
+		},
+		{
+			"proto": "tcp",
+			"p": 5222,
+			"app": "WhatsApp",
+			"c": "Mensajería"
+		},
+		{
+			"proto": "tcp",
+			"p": "993",
+			"app": "Correo",
+			"c": "Correo"
+		},
+		{
+			"proto": "tcp",
+			"p": "995",
+			"app": "Correo",
+			"c": "Correo"
+		},
+		{
+			"proto": "tcp",
+			"p": "465",
+			"app": "Correo",
+			"c": "Correo"
+		},
+		{
+			"proto": "tcp",
+			"p": "587",
+			"app": "Correo",
+			"c": "Correo"
+		},
+		{
+			"proto": "tcp",
+			"p": 554,
+			"app": "Cámaras / NVR",
+			"c": "Domótica",
+			"local": true
+		},
+		{
+			"proto": "tcp",
+			"p": "8000-8001",
+			"app": "Cámaras / NVR",
+			"c": "Domótica",
+			"local": true
+		},
+		{
+			"proto": "tcp",
+			"p": 9000,
+			"app": "Cámaras / NVR",
+			"c": "Domótica",
+			"local": true
+		},
+		{
+			"proto": "tcp",
+			"p": "1883",
+			"app": "MQTT (domótica)",
+			"c": "Domótica"
+		},
+		{
+			"proto": "tcp",
+			"p": "8883",
+			"app": "MQTT (domótica)",
+			"c": "Domótica"
+		},
+		{
+			"proto": "tcp",
+			"p": 5555,
+			"app": "ADB",
+			"c": "Administración",
+			"local": true
+		},
+		{
+			"proto": "tcp",
+			"p": 1935,
+			"app": "Transmisión en vivo (RTMP)",
+			"c": "Video"
+		},
+		{
+			"proto": "tcp",
+			"p": "6600",
+			"app": "MPD",
+			"c": "Música",
+			"local": true
+		},
+		{
+			"proto": "icmp",
+			"p": "0-255",
+			"app": "Ping",
+			"c": "Sistema"
+		},
+		{
+			"proto": "udp",
+			"p": 443,
+			"app": "QUIC (sin nombre)",
+			"c": "Otros"
+		},
+		{
+			"proto": "tcp",
+			"p": 443,
+			"app": "HTTPS (sin nombre)",
+			"c": "Otros"
+		},
+		{
+			"proto": "tcp",
+			"p": 80,
+			"app": "HTTP (sin nombre)",
+			"c": "Otros"
+		}
+	],
+	"patrones": [
+		{
+			"p": "whatsapp",
+			"en": [
+				"fbcdn.net",
+				"facebook.com",
+				"whatsapp.net"
+			],
+			"app": "WhatsApp"
+		},
+		{
+			"p": "instagram",
+			"en": [
+				"fbcdn.net",
+				"facebook.com",
+				"cdninstagram.com"
+			],
+			"app": "Instagram"
+		},
+		{
+			"p": "threads",
+			"en": [
+				"fbcdn.net",
+				"facebook.com"
+			],
+			"app": "Threads"
+		},
+		{
+			"p": "messenger",
+			"en": [
+				"fbcdn.net",
+				"facebook.com"
+			],
+			"app": "Messenger"
+		},
+		{
+			"p": "rr",
+			"en": [
+				"googlevideo.com"
+			],
+			"app": "YouTube"
+		}
+	]
+}

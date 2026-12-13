@@ -1,0 +1,26 @@
+config flujos 'main'
+	option enabled '1'
+	# interfaces LAN donde se capturan solo respuestas DNS y saludos TLS
+	# (el instalador pone aquí las redes LAN del router; añade una línea por cada VLAN)
+	list interfaces 'br-lan'
+	# segundos entre lecturas de conntrack
+	option intervalo '10'
+	# se olvida lo que un cliente no usa desde hace N días
+	option retencion_dias '7'
+	# contar también las conexiones del propio router
+	option incluir_router '0'
+	# copia en RAM (tmpfs) cada 15 min: sobrevive a reinicios del servicio, no del router
+	option copia_ram '/tmp/flujos.json'
+	# copia en la flash UNA vez al día para sobrevivir a reinicios del router.
+	# Vacío = nunca escribe en la flash (por defecto).
+	option guardar_flash ''
+	# nombre de las conexiones QUIC (HTTP/3): 1 = sí
+	option quic '1'
+	# protección de memoria: el servicio se recorta si la RAM libre del router baja de
+	# este porcentaje (pausa las capturas por debajo; la contabilidad sigue)
+	option ram_minima '20'
+	# tope de memoria de todos los procesos del servicio juntos (MB)
+	option memoria_max_mb '64'
+	# idioma de los avisos al móvil: auto = el de LuCI (Sistema › Sistema › Idioma), es, en…
+	# (la página siempre sigue el idioma de LuCI)
+	option idioma 'auto'
