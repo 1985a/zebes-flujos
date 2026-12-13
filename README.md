@@ -116,14 +116,27 @@ Tras cambiarla: `/etc/init.d/flujos restart`.
 
 ## Cómo se ve
 
-Ejemplo de la pestaña «En vivo» (datos de ejemplo):
+*Capturas de una red real con los nombres de los equipos, IPs, MACs y dominios cambiados por datos de ejemplo.*
 
-| Cliente | Aplicación | Sitio / destino | Conexiones | Velocidad |
-|---|---|---|---|---|
-| **+** tv-salon | Netflix ×6 | nflxvideo.net y 2 destinos más | 6 | 18.2 Mbit/s |
-| **+** laptop-trabajo | Microsoft 365 ×14 | outlook.office.com y 5 destinos más | 14 | 1.1 Mbit/s |
-| **+** camara-patio | Cámaras / NVR ×3 | ⇠ 192.168.1.50 tcp/554 | 3 | 950 Kbit/s |
-| movil-ana | WhatsApp | mmg.whatsapp.net tcp/443 | 1 | 120 Kbit/s |
+**Aplicaciones**: tráfico de cada aplicación en las últimas 24 horas.
+
+![Pestaña Aplicaciones](docs/capturas/aplicaciones.png)
+
+**Clientes**: cada equipo con su fabricante, velocidad actual y aplicaciones; al pulsarlo se ven su gráfica y los sitios que visita.
+
+![Pestaña Clientes](docs/capturas/clientes.png)
+
+**En vivo**: conexiones abiertas agrupadas por equipo y aplicación; **+** despliega cada grupo.
+
+![Pestaña En vivo](docs/capturas/en-vivo.png)
+
+**Historial**: totales de los últimos 8 días.
+
+![Pestaña Historial](docs/capturas/historial.png)
+
+**Control**: bloqueo por aplicación, equipo y horario, y avisos al móvil.
+
+![Pestaña Control](docs/capturas/control.png)
 
 Un aviso al móvil:
 
@@ -202,3 +215,5 @@ wget -qO- https://raw.githubusercontent.com/1985a/zebes-flujos/main/instalar-rou
 or from a PC: `./instalar.sh root@192.168.1.1`. Then open LuCI › Status › Network flows. Requires
 OpenWrt 22.03+ with LuCI; missing packages (ucode modules, tcpdump-mini, nftables) are installed
 automatically. Licensed under MIT.
+
+![Applications tab (English)](docs/capturas/aplicaciones-en.png)
